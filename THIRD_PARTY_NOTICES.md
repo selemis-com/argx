@@ -692,8 +692,8 @@ Apache License 2.0
 #### Used by
 - [serde_spanned]( https://github.com/toml-rs/toml ) 1.1.3
 - [toml_datetime]( https://github.com/toml-rs/toml ) 1.1.3+spec-1.1.0
-- [toml_edit]( https://github.com/toml-rs/toml ) 0.25.19+spec-1.1.0
-- [toml_parser]( https://github.com/toml-rs/toml ) 1.1.5+spec-1.1.0
+- [toml_edit]( https://github.com/toml-rs/toml ) 0.25.21+spec-1.1.0
+- [toml_parser]( https://github.com/toml-rs/toml ) 1.1.7+spec-1.1.0
 - [toml_writer]( https://github.com/toml-rs/toml ) 1.2.0+spec-1.1.0
 
 #### License
@@ -1342,7 +1342,7 @@ Apache License 2.0
 - [autocfg]( https://github.com/cuviper/autocfg ) 1.5.1
 - [displaydoc]( https://github.com/yaahc/displaydoc ) 0.2.7
 - [equivalent]( https://github.com/indexmap-rs/equivalent ) 1.0.3
-- [form_urlencoded]( https://github.com/servo/rust-url ) 1.2.2
+- [form_urlencoded]( https://github.com/servo/rust-url ) 1.2.3
 - [hashbrown]( https://github.com/rust-lang/hashbrown ) 0.17.1
 - [idna]( https://github.com/servo/rust-url/ ) 1.1.0
 - [idna_adapter]( https://github.com/hsivonen/idna_adapter ) 1.2.2
@@ -1353,7 +1353,7 @@ Apache License 2.0
 - [similar]( https://github.com/mitsuhiko/similar ) 3.2.1
 - [smallvec]( https://github.com/servo/rust-smallvec ) 1.16.5
 - [stable_deref_trait]( https://github.com/storyyeller/stable_deref_trait ) 1.2.1
-- [url]( https://github.com/servo/rust-url ) 2.5.8
+- [url]( https://github.com/servo/rust-url ) 2.5.9
 - [uuid]( https://github.com/uuid-rs/uuid ) 1.29.2
 - [wait-timeout]( https://github.com/alexcrichton/wait-timeout ) 0.2.1
 
@@ -1575,11 +1575,11 @@ Apache License 2.0
 - [quote]( https://github.com/dtolnay/quote ) 1.0.47
 - [ref-cast-impl]( https://github.com/dtolnay/ref-cast ) 1.0.27
 - [ref-cast]( https://github.com/dtolnay/ref-cast ) 1.0.27
-- [serde]( https://github.com/serde-rs/serde ) 1.0.229
-- [serde_core]( https://github.com/serde-rs/serde ) 1.0.229
-- [serde_derive]( https://github.com/serde-rs/serde ) 1.0.229
+- [serde]( https://github.com/serde-rs/serde ) 1.0.230
+- [serde_core]( https://github.com/serde-rs/serde ) 1.0.230
+- [serde_derive]( https://github.com/serde-rs/serde ) 1.0.230
 - [serde_derive_internals]( https://github.com/serde-rs/serde ) 0.30.0
-- [serde_json]( https://github.com/serde-rs/json ) 1.0.154
+- [serde_json]( https://github.com/serde-rs/json ) 1.0.157
 - [syn]( https://github.com/dtolnay/syn ) 3.0.10
 - [thiserror-impl]( https://github.com/dtolnay/thiserror ) 2.0.21
 - [thiserror]( https://github.com/dtolnay/thiserror ) 2.0.21
