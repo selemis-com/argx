@@ -127,7 +127,7 @@ doc: ## Build the documentation.
 
 .PHONY: lock
 lock: ## Recreate the Cargo.lock file with the current dependencies.
-	cargo generate-lockfile --offline
+	cargo generate-lockfile
 
 .PHONY: clean
 clean: ## Clean the project.
