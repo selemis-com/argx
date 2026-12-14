@@ -80,13 +80,10 @@ impl UiProject {
     /// Builds the Cargo command used for this downstream project.
     fn command(&self) -> Command {
         let cargo = env::var_os("CARGO").unwrap_or_else(|| OsString::from("cargo"));
-        Command::new(cargo).current_dir(&self.root).env("CARGO_TARGET_DIR", ui_target_dir()).args([
-            "check",
-            "--quiet",
-            "--color",
-            "never",
-            "--offline",
-        ])
+        Command::new(cargo)
+            .current_dir(&self.root)
+            .env("CARGO_TARGET_DIR", ui_target_dir())
+            .args(["check", "--quiet", "--color", "never"])
     }
 
     /// Builds a Cargo command that preserves structured compiler diagnostics.
@@ -96,7 +93,6 @@ impl UiProject {
             "check",
             "--color",
             "never",
-            "--offline",
             "--message-format=json",
         ])
     }
